@@ -7,5 +7,5 @@ if not lst or len(lst) < ln:
     print('List is not full')
     quit()
 
-print(f'Max element is {max(lst)}')
+print(f'Max element is {min(lst)}')
 
