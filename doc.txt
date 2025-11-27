@@ -1,0 +1,5 @@
+Script gets and list from user when he or she starts uses a script
+
+If there no list got from user, then there is no max element and the program stops
+
+Otherwise we use max() to find max element
